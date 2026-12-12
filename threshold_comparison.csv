@@ -1,0 +1,4 @@
+threshold,accuracy,precision,recall,f1,customers contacted,net benefit ($)
+Default 0.50,0.73,0.566,0.462,0.509,173,13173
+F1-optimal 0.33,0.719,0.525,0.741,0.614,299,19465
+Profit-optimal 0.28,0.68,0.483,0.783,0.597,344,18492

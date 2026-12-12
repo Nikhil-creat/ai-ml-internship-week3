@@ -1,0 +1,122 @@
+{
+ "features": [
+  "gender",
+  "SeniorCitizen",
+  "Partner",
+  "Dependents",
+  "tenure",
+  "PhoneService",
+  "MultipleLines",
+  "InternetService",
+  "OnlineSecurity",
+  "OnlineBackup",
+  "DeviceProtection",
+  "TechSupport",
+  "StreamingTV",
+  "StreamingMovies",
+  "Contract",
+  "PaperlessBilling",
+  "PaymentMethod",
+  "MonthlyCharges",
+  "TotalCharges",
+  "num_services",
+  "avg_monthly_spend",
+  "is_autopay"
+ ],
+ "numeric": {
+  "SeniorCitizen": [
+   0.0,
+   1.0
+  ],
+  "tenure": [
+   0.0,
+   72.0
+  ],
+  "MonthlyCharges": [
+   18.25,
+   153.6775
+  ],
+  "TotalCharges": [
+   0.0,
+   8574.15
+  ],
+  "num_services": [
+   0.0,
+   8.0
+  ],
+  "avg_monthly_spend": [
+   17.34,
+   122.93
+  ]
+ },
+ "categorical": {
+  "Contract": [
+   "Month-to-month",
+   "One year",
+   "Two year"
+  ],
+  "Dependents": [
+   "No",
+   "Yes"
+  ],
+  "DeviceProtection": [
+   "No",
+   "Yes"
+  ],
+  "InternetService": [
+   "DSL",
+   "Fiber optic",
+   "No"
+  ],
+  "MultipleLines": [
+   "No",
+   "Yes"
+  ],
+  "OnlineBackup": [
+   "No",
+   "Yes"
+  ],
+  "OnlineSecurity": [
+   "No",
+   "Yes"
+  ],
+  "PaperlessBilling": [
+   "No",
+   "Yes"
+  ],
+  "Partner": [
+   "No",
+   "Yes"
+  ],
+  "PaymentMethod": [
+   "Bank transfer (automatic)",
+   "Credit card (automatic)",
+   "Electronic check",
+   "Mailed check"
+  ],
+  "PhoneService": [
+   "No",
+   "Yes"
+  ],
+  "StreamingMovies": [
+   "No",
+   "Yes"
+  ],
+  "StreamingTV": [
+   "No",
+   "Yes"
+  ],
+  "TechSupport": [
+   "No",
+   "Yes"
+  ],
+  "gender": [
+   "Female",
+   "Male"
+  ],
+  "is_autopay": [
+   "No",
+   "Yes"
+  ]
+ }
+}

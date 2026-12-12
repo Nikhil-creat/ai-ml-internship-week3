@@ -1,0 +1,6 @@
+,CV ROC-AUC,std,CV PR-AUC
+Logistic Regression,0.8158,0.0145,0.6391
+Voting Ensemble,0.8141,0.0138,0.6371
+Gradient Boosting,0.811,0.0151,0.6332
+Random Forest,0.8078,0.0121,0.6178
+Neural Network (MLP),0.8052,0.0147,0.6281

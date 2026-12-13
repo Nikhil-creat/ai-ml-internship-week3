@@ -58,6 +58,7 @@
   "Model, F1 threshold": 19465,
   "Model, profit threshold": 18492
  },
+ "model_version": "1.0.0",
  "model_sha256": "d0e1db0c275640b517d2b9fcb71a73408c204875167755394cdb920693a81c5a",
  "conformal": {
   "alpha": 0.1,

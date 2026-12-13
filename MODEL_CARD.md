@@ -1,6 +1,7 @@
 # Model Card: Customer Churn Classifier (Week 3)
 
 ## Model
+- **Version:** 1.0.0 (see `CHANGELOG.md`)
 - **Type:** Calibrated Logistic Regression inside a scikit-learn `Pipeline` (StandardScaler + OneHotEncoder + model + sigmoid calibration)
 - **File:** `models/churn_model.joblib` (settings in `models/model_metadata.json`)
 - **Task:** binary classification, predict whether a telecom customer will churn

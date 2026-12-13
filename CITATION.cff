@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+title: "Customer Churn Intelligence: from model to production-ready ML system"
+type: software
+version: 1.0.0
+date-released: 2026-12-12
+license: MIT
+repository-code: "https://github.com/Nikhil-creat/ai-ml-internship-week3"
+authors:
+  - family-names: "Sriramoju"
+    given-names: "Nikhil Chary"
+keywords:
+  - machine learning
+  - customer churn
+  - conformal prediction
+  - model monitoring
